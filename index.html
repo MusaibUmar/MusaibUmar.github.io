@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Musaib Umar, data scientist</title>
+<meta name="description" content="Musaib Umar is a data scientist in Leeds working with Python, R and SQL on machine learning, statistical modelling and data applications.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://musaibumar.me/">
+<meta property="og:title" content="Musaib Umar, data scientist">
+<meta property="og:description" content="Machine learning, statistical modelling and data applications.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://musaibumar.me/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f3fd6'/%3E%3Cpath d='M0 26C10 26 11 11 17 11S24 28 32 28V32H0Z' fill='%23fff'/%3E%3Ccircle cx='17' cy='8' r='3.5' fill='%23ffd23f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap">
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#fff, #11131a);
+  --ink: light-dark(#14161f, #eef0f7);
+  --soft: light-dark(#525768, #aab0c2);
+  --line: light-dark(#d9dce6, #303545);
+  --link: light-dark(#1f3fd6, #9db0ff);
+  --field: light-dark(#1f3fd6, #1a34b3);
+  --sun: #ffd23f;
+}
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 1.0625rem/1.6 Figtree, system-ui, sans-serif; overflow-wrap: break-word; }
+h1, h2, h3, p, ul, dl, dd { margin: 0; padding: 0; }
+h1, h2, h3 { line-height: 1.12; text-wrap: balance; letter-spacing: -.02em; }
+h2 { font-size: clamp(1.75rem, 1.3rem + 2vw, 2.5rem); font-weight: 800; margin-bottom: 2rem; }
+h3 { font-size: 1.375rem; font-weight: 800; }
+p, li { max-width: 62ch; text-wrap: pretty; }
+a { color: var(--link); text-underline-offset: .2em; }
+:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; }
+main :focus-visible { outline-color: var(--link); }
+.wrap { padding-inline: max(1.25rem, (100% - 70rem) / 2); }
+.soft { color: var(--soft); }
+.skip { position: absolute; left: 1rem; top: -5rem; background: var(--sun); color: #14161f; padding: .75rem 1rem; z-index: 2; }
+.skip:focus { top: 1rem; }
+
+.hero { background: var(--field); color: #fff; position: relative; overflow: hidden; }
+.hero a { color: #fff; }
+nav { display: flex; flex-wrap: wrap; justify-content: space-between; column-gap: 2rem; padding-block: 1rem; }
+nav a { display: inline-block; padding-block: .6rem; font-weight: 600; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+nav div { display: flex; flex-wrap: wrap; column-gap: 1.5rem; }
+.intro { position: relative; z-index: 1; padding-top: clamp(1.5rem, 5vw, 4rem); }
+h1 { font-size: clamp(2.6rem, 1.7rem + 4vw, 4.5rem); font-weight: 800; }
+.intro p { font-size: 1.25rem; line-height: 1.5; max-width: 34ch; margin-top: 1.25rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.75rem; }
+.actions a { padding: .7rem 1.25rem; border: 2px solid #fff; border-radius: .5rem; font-weight: 600; text-decoration: none; }
+.actions a:hover { background: #fff; color: #1f3fd6; }
+.actions a:first-child { background: var(--sun); border-color: var(--sun); color: #14161f; }
+.actions a:first-child:hover { background: #fff; border-color: #fff; }
+.curve { position: relative; height: clamp(15rem, 36vw, 27rem); margin-top: clamp(-13rem, 12rem - 27vw, 1rem); }
+.curve svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.ball { position: absolute; left: 66%; top: 12%; width: 2.25rem; aspect-ratio: 1; border-radius: 50%; background: var(--sun); translate: -50% -100%; }
+.tag { position: absolute; font-size: .9375rem; font-weight: 600; line-height: 1.3; color: var(--ink); }
+.tag.top { left: 66%; top: clamp(24%, 60% - 5vw, 45%); translate: -50% 0; text-align: center; }
+
+section { padding-block: clamp(3rem, 7vw, 5.5rem); }
+.lead { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: 2rem 4rem; padding-block: 2.5rem; border-top: 1px solid var(--line); }
+.lead p + p, .trio p + p, h3 + p { margin-top: .75rem; }
+.figs { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; align-content: start; }
+.figs div { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
+.figs dd { font-size: 2.75rem; line-height: 1.1; font-weight: 800; letter-spacing: -.03em; color: var(--link); }
+.figs dt, .bars { font-size: .9375rem; }
+.bars { list-style: none; display: grid; gap: .9rem; align-content: start; }
+.bars li { max-width: none; }
+.bars span { display: flex; justify-content: space-between; font-weight: 600; }
+.bars i { display: block; height: .75rem; margin-top: .3rem; background: var(--line); width: var(--v); }
+.bars li:first-child i { background: var(--link); }
+.trio { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 2.5rem 3rem; border-top: 1px solid var(--line); padding-top: 2.5rem; }
+
+.work { background: light-dark(#eef1ff, #191d2b); }
+.job { display: grid; grid-template-columns: 15rem 1fr; gap: .75rem 3rem; }
+.job + .job { margin-top: 3rem; }
+.job ul { padding-left: 1.1rem; margin-top: .75rem; }
+.job li + li { margin-top: .5rem; }
+@media (max-width: 48rem) { .job { grid-template-columns: 1fr; } }
+
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 3.5rem 4rem; padding-block: clamp(3rem, 7vw, 5.5rem); }
+sub { line-height: 0; }
+.two section { padding-block: 0; }
+.two article + article { margin-top: 2rem; }
+.skills dt { font-weight: 800; }
+.skills dd { color: var(--soft); }
+.skills dd + dt { margin-top: 1.25rem; }
+
+footer { background: var(--field); color: #fff; padding-block: clamp(3rem, 7vw, 5rem); }
+footer h2 { margin-bottom: 1rem; }
+footer a { color: #fff; }
+footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: .5rem 2rem; margin-top: 1.5rem; font-weight: 600; }
+footer li a { display: inline-block; padding-block: .5rem; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#projects">Skip to projects</a>
+
+<header class="hero">
+  <nav class="wrap" aria-label="Main">
+    <a href="/">Musaib Umar</a>
+    <div>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+  <div class="intro wrap">
+    <h1>Musaib Umar</h1>
+    <p>Data scientist in Leeds. I build predictive models and the applications that put them to use.</p>
+    <div class="actions">
+      <a href="mailto:musaibumar2003@gmail.com">Email me</a>
+      <a href="https://github.com/MusaibUmar">GitHub</a>
+      <a href="https://www.linkedin.com/in/musaib-umar-8330b2227">LinkedIn</a>
+    </div>
+  </div>
+  <div class="curve" role="img" aria-label="Illustration of a reaction energy curve, with a ball resting at the top of the activation barrier">
+    <svg viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true">
+      <path fill="#4d69ea" d="M0 262C420 262 640 110 800 110S920 180 1000 190V300H0Z"/>
+      <path fill="#8ea1f7" d="M0 272C300 272 390 150 500 150S700 262 1000 262V300H0Z"/>
+      <path fill="var(--bg)" d="M0 280C430 280 540 36 660 36S800 286 1000 286V300H0Z"/>
+    </svg>
+    <span class="ball"></span>
+    <span class="tag top">Activation<br>barrier</span>
+  </div>
+</header>
+
+<main>
+  <section id="projects" class="wrap">
+    <h2>Projects</h2>
+
+    <article class="lead">
+      <div>
+        <h3>Predicting energy barriers in chemical reactions</h3>
+        <p class="soft">MSc dissertation. R, caret, XGBoost, EM algorithm</p>
+        <p>Predicts S<sub>N</sub>2 activation barriers from routine lab data such as yield, temperature and solvent, as a low-cost alternative to quantum calculations. Co-supervised by the Schools of Mathematics and Chemistry.</p>
+        <p>I also wrote a ridge-regularised mixture of regressions from scratch. My diagnostics rejected an overfit 8-component solution in favour of 3 chemically coherent groups.</p>
+      </div>
+      <dl class="figs">
+        <div><dt>kcal/mol test RMSE, from a tuned random forest</dt><dd>4.46</dd></div>
+        <div><dt>R², against 0.25 to 0.29 for linear baselines</dt><dd>0.55</dd></div>
+        <div><dt>models benchmarked with 5-fold cross-validation</dt><dd>9</dd></div>
+        <div><dt>reactions in the simulation study</dt><dd>1,000</dd></div>
+      </dl>
+    </article>
+
+    <article class="lead">
+      <div>
+        <h3>Predicting student outcomes</h3>
+        <p class="soft">Python, LSTM, XGBoost, scikit-learn</p>
+        <p>Classifies students as pass, fail, distinction or withdrawn from 582k+ Open University records, using 22 engineered time-series features.</p>
+        <p>Weekly engagement, cumulative scores and clickstream patterns were the key predictors for stepping in early.</p>
+        <p><a href="https://github.com/MusaibUmar/Student-Perfomance-Prediction-System">Student outcomes code</a></p>
+      </div>
+      <ul class="bars" aria-label="Accuracy by model">
+        <li><span>LSTM accuracy <b>73.3%</b></span><i style="--v:73.3%"></i></li>
+        <li><span>XGBoost <b>70.9%</b></span><i style="--v:70.9%"></i></li>
+        <li><span>Random forest <b>60.5%</b></span><i style="--v:60.5%"></i></li>
+        <li><span>Logistic regression <b>59.3%</b></span><i style="--v:59.3%"></i></li>
+      </ul>
+    </article>
+
+    <div class="trio">
+      <article>
+        <h3>Class EZ</h3>
+        <p class="soft">FastAPI, Node.js, Gemini API, AssemblyAI</p>
+        <p>Turns lecture slides and audio recordings into structured study notes.</p>
+      </article>
+      <article>
+        <h3>Property insights query engine</h3>
+        <p class="soft">Python, Streamlit, pandas, FastAPI</p>
+        <p>Lets realtors search and filter a cleaned real estate dataset of 1M+ rows and 25 columns.</p>
+      </article>
+      <article>
+        <h3>AI code optimizer</h3>
+        <p class="soft">Python, CodeLlama, Ollama, Streamlit</p>
+        <p>Optimises, generates, explains and debugs code with CodeLlama, running locally or in the cloud.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="experience" class="work wrap">
+    <h2>Experience</h2>
+    <article class="job">
+      <p class="soft">Nov 2026 to present<br>Remote</p>
+      <div>
+        <h3>AI Intern, Rudvik AI Solutions (Reborg.ai)</h3>
+        <ul>
+          <li>Analyse new regulations and amendments to work out how each affects data across the company’s databases.</li>
+          <li>Trace requirements to specific tables, fields and records that must be updated, restricted or flagged.</li>
+          <li>Query and profile affected data in SQL and Python to scope each change and support remediation decisions.</li>
+        </ul>
+      </div>
+    </article>
+    <article class="job">
+      <p class="soft">Dec 2025 to Feb 2026<br>Leeds, England</p>
+      <div>
+        <h3>Data Scientist Intern, Sky Bay Real Estate</h3>
+        <ul>
+          <li>Built models to forecast lead conversion and client lifetime value, improving marketing resource allocation by 25%.</li>
+          <li>Segmented UK investors in UAE property by profitability, using the RFME framework.</li>
+          <li>Grouped properties into three clusters by rental yield, capital appreciation potential and risk, using Gaussian mixture models.</li>
+          <li>Applied LSTM and XGBoost to property valuation and ROI, with interactive dashboards for non-technical stakeholders.</li>
+        </ul>
+      </div>
+    </article>
+  </section>
+
+  <div class="two wrap">
+    <section id="education">
+      <h2>Education</h2>
+      <article>
+        <h3>MSc Data Science &amp; Data Analytics</h3>
+        <p>University of Leeds</p>
+        <p class="soft">Sep 2025 to Sep 2026</p>
+      </article>
+      <article>
+        <h3>BTech Computer Science &amp; Engineering (Data Science)</h3>
+        <p>Mahatma Gandhi Institute of Technology, Telangana</p>
+        <p class="soft">Oct 2020 to Aug 2024</p>
+      </article>
+    </section>
+    <section id="skills">
+      <h2>Skills</h2>
+      <dl class="skills">
+        <dt>Languages</dt>
+        <dd>Python, R, SQL, C, Java, JavaScript, HTML/CSS, Kotlin</dd>
+        <dt>Machine learning and data</dt>
+        <dd>scikit-learn, XGBoost, TensorFlow, PyTorch, caret, pandas, NumPy, Matplotlib, ggplot2, Streamlit</dd>
+        <dt>Frameworks and databases</dt>
+        <dd>FastAPI, Flask, Django, React, Node.js, MongoDB, PostgreSQL</dd>
+        <dt>Tools</dt>
+        <dd>Git, Docker, Google Cloud Platform, Linux, Visual Studio, PyCharm, LaTeX</dd>
+      </dl>
+    </section>
+  </div>
+</main>
+
+<footer id="contact" class="wrap">
+  <h2>Get in touch</h2>
+  <p>Email is the best way to reach me.</p>
+  <ul>
+    <li><a href="mailto:musaibumar2003@gmail.com">musaibumar2003@gmail.com</a></li>
+    <li><a href="https://github.com/MusaibUmar">GitHub</a></li>
+    <li><a href="https://www.linkedin.com/in/musaib-umar-8330b2227">LinkedIn</a></li>
+  </ul>
+</footer>
+</body>
+</html>
