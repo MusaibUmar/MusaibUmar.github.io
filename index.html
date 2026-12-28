@@ -11,10 +11,16 @@
 <meta property="og:description" content="Machine learning, statistical modelling and data applications.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://musaibumar.me/">
+<meta property="og:image" content="https://musaibumar.me/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Musaib Umar, data scientist">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f3fd6'/%3E%3Cpath d='M0 26C10 26 11 11 17 11S24 28 32 28V32H0Z' fill='%23fff'/%3E%3Ccircle cx='17' cy='8' r='3.5' fill='%23ffd23f'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap"></noscript>
 <style>
 :root {
   color-scheme: light dark;
@@ -48,23 +54,30 @@ nav { display: flex; flex-wrap: wrap; justify-content: space-between; column-gap
 nav a { display: inline-block; padding-block: .6rem; font-weight: 600; text-decoration: none; }
 nav a:hover { text-decoration: underline; }
 nav div { display: flex; flex-wrap: wrap; column-gap: 1.5rem; }
+.mark { line-height: 0; }
+nav .mark { padding-block: .25rem; }
+@media (max-width: 30rem) { .mark { display: none !important; } nav div { width: 100%; justify-content: space-between; column-gap: .75rem; } }
 .intro { position: relative; z-index: 1; padding-top: clamp(1.5rem, 5vw, 4rem); }
 h1 { font-size: clamp(2.6rem, 1.7rem + 4vw, 4.5rem); font-weight: 800; }
 .intro p { font-size: 1.25rem; line-height: 1.5; max-width: 34ch; margin-top: 1.25rem; }
-.actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.75rem; }
-.actions a { padding: .7rem 1.25rem; border: 2px solid #fff; border-radius: .5rem; font-weight: 600; text-decoration: none; }
+.actions { display: flex; flex-wrap: wrap; gap: .625rem; margin-top: 1.75rem; }
+.actions a { padding: .7rem clamp(.8rem, 3.5vw, 1.25rem); border: 2px solid #fff; border-radius: .5rem; font-weight: 600; text-decoration: none; }
 .actions a:hover { background: #fff; color: #1f3fd6; }
+.actions a { transition: background-color .15s, color .15s; }
 .actions a:first-child { background: var(--sun); border-color: var(--sun); color: #14161f; }
 .actions a:first-child:hover { background: #fff; border-color: #fff; }
 .curve { position: relative; height: clamp(15rem, 36vw, 27rem); margin-top: clamp(-13rem, 12rem - 27vw, 1rem); }
-.curve svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.curve svg { position: absolute; inset: 0; width: 100%; height: calc(100% + 2px); }
 .ball { position: absolute; left: 66%; top: 12%; width: 2.25rem; aspect-ratio: 1; border-radius: 50%; background: var(--sun); translate: -50% -100%; }
 .tag { position: absolute; font-size: .9375rem; font-weight: 600; line-height: 1.3; color: var(--ink); }
-.tag.top { left: 66%; top: clamp(24%, 60% - 5vw, 45%); translate: -50% 0; text-align: center; }
+.tag.start { left: max(1.25rem, (100% - 70rem) / 2); bottom: 0; }
+.tag.end { right: max(1.25rem, (100% - 70rem) / 2); bottom: 0; }
+.tag.top { left: 66%; top: clamp(24%, 60% - 11vw, 43%); translate: -50% 0; text-align: center; }
 
 section { padding-block: clamp(3rem, 7vw, 5.5rem); }
 .lead { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: 2rem 4rem; padding-block: 2.5rem; border-top: 1px solid var(--line); }
 .lead p + p, .trio p + p, h3 + p { margin-top: .75rem; }
+.job h3 + p { margin-top: .25rem; font-weight: 600; }
 .figs { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; align-content: start; }
 .figs div { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
 .figs dd { font-size: 2.75rem; line-height: 1.1; font-weight: 800; letter-spacing: -.03em; color: var(--link); }
@@ -74,10 +87,12 @@ section { padding-block: clamp(3rem, 7vw, 5.5rem); }
 .bars span { display: flex; justify-content: space-between; font-weight: 600; }
 .bars i { display: block; height: .75rem; margin-top: .3rem; background: var(--line); width: var(--v); }
 .bars li:first-child i { background: var(--link); }
-.trio { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 2.5rem 3rem; border-top: 1px solid var(--line); padding-top: 2.5rem; }
+.trio { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: 2.5rem clamp(1.5rem, 3.5vw, 3rem); border-top: 1px solid var(--line); padding-top: 2.5rem; }
+
+.trio svg { display: block; width: 100%; height: auto; border-radius: .5rem; margin-bottom: 1.25rem; }
 
 .work { background: light-dark(#eef1ff, #191d2b); }
-.job { display: grid; grid-template-columns: 15rem 1fr; gap: .75rem 3rem; }
+.job { display: grid; grid-template-columns: 1fr 2fr; gap: .75rem 4rem; }
 .job + .job { margin-top: 3rem; }
 .job ul { padding-left: 1.1rem; margin-top: .75rem; }
 .job li + li { margin-top: .5rem; }
@@ -93,6 +108,7 @@ sub { line-height: 0; }
 
 footer { background: var(--field); color: #fff; padding-block: clamp(3rem, 7vw, 5rem); }
 footer h2 { margin-bottom: 1rem; }
+footer p { font-size: 1.25rem; }
 footer a { color: #fff; }
 footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: .5rem 2rem; margin-top: 1.5rem; font-weight: 600; }
 footer li a { display: inline-block; padding-block: .5rem; }
@@ -104,7 +120,7 @@ footer li a { display: inline-block; padding-block: .5rem; }
 
 <header class="hero">
   <nav class="wrap" aria-label="Main">
-    <a href="/">Musaib Umar</a>
+    <a class="mark" href="/" aria-label="Musaib Umar, home"><svg viewBox="0 0 32 32" width="40" height="40" aria-hidden="true"><path fill="#fff" d="M0 28C10 28 11 12 17 12S24 28 32 28Z"/><circle cx="17" cy="7.5" r="4" fill="#ffd23f"/></svg></a>
     <div>
       <a href="#projects">Projects</a>
       <a href="#experience">Experience</a>
@@ -123,12 +139,14 @@ footer li a { display: inline-block; padding-block: .5rem; }
   </div>
   <div class="curve" role="img" aria-label="Illustration of a reaction energy curve, with a ball resting at the top of the activation barrier">
     <svg viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true">
-      <path fill="#4d69ea" d="M0 262C420 262 640 110 800 110S920 180 1000 190V300H0Z"/>
-      <path fill="#8ea1f7" d="M0 272C300 272 390 150 500 150S700 262 1000 262V300H0Z"/>
-      <path fill="var(--bg)" d="M0 280C430 280 540 36 660 36S800 286 1000 286V300H0Z"/>
+      <path fill="#4d69ea" d="M0 236C420 236 640 100 800 100S920 170 1000 180V300H0Z"/>
+      <path fill="#8ea1f7" d="M0 248C300 248 390 140 500 140S700 240 1000 240V300H0Z"/>
+      <path fill="var(--bg)" d="M0 258C430 258 540 36 660 36S800 266 1000 266V300H0Z"/>
     </svg>
     <span class="ball"></span>
     <span class="tag top">Activation<br>barrier</span>
+    <span class="tag start">Reactants</span>
+    <span class="tag end">Products</span>
   </div>
 </header>
 
@@ -157,7 +175,7 @@ footer li a { display: inline-block; padding-block: .5rem; }
         <p class="soft">Python, LSTM, XGBoost, scikit-learn</p>
         <p>Classifies students as pass, fail, distinction or withdrawn from 582k+ Open University records, using 22 engineered time-series features.</p>
         <p>Weekly engagement, cumulative scores and clickstream patterns were the key predictors for stepping in early.</p>
-        <p><a href="https://github.com/MusaibUmar/Student-Perfomance-Prediction-System">Student outcomes code</a></p>
+        <p><a href="https://github.com/MusaibUmar/Student-Perfomance-Prediction-System">View the code on GitHub</a></p>
       </div>
       <ul class="bars" aria-label="Accuracy by model">
         <li><span>LSTM accuracy <b>73.3%</b></span><i style="--v:73.3%"></i></li>
@@ -169,16 +187,19 @@ footer li a { display: inline-block; padding-block: .5rem; }
 
     <div class="trio">
       <article>
+        <svg viewBox="0 0 320 150" aria-hidden="true"><path fill="#1f3fd6" d="M0 0h320v150H0z"/><g stroke="#fff" stroke-width="7" stroke-linecap="round"><path d="M36 65v20M52 50v50M68 36v78M84 56v38M100 44v62M116 62v26"/></g><path fill="#fff" d="M176 26h108v124H176z"/><path stroke="#1f3fd6" stroke-width="7" stroke-linecap="round" d="M194 50h48"/><path stroke="#b9c4f8" stroke-width="6" stroke-linecap="round" d="M194 72h72M194 90h72M194 108h52"/><path fill="none" stroke="#ffd23f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" d="M134 75h26m-9-9 9 9-9 9"/></svg>
         <h3>Class EZ</h3>
         <p class="soft">FastAPI, Node.js, Gemini API, AssemblyAI</p>
         <p>Turns lecture slides and audio recordings into structured study notes.</p>
       </article>
       <article>
+        <svg viewBox="0 0 320 150" aria-hidden="true"><path fill="#ffd23f" d="M0 0h320v150H0z"/><path fill="#14161f" d="M46 150V74l44-32 44 32v76z"/><path fill="#ffd23f" d="M78 104h24v46H78zM64 78h16v14H64zM100 78h16v14h-16z"/><path fill="#1f3fd6" d="M184 150V58h56v92z"/><path fill="#fff" d="M196 72h12v12h-12zM216 72h12v12h-12zM196 96h12v12h-12zM216 96h12v12h-12zM196 120h12v12h-12zM216 120h12v12h-12z"/><circle cx="252" cy="52" r="24" fill="#fff" stroke="#14161f" stroke-width="7"/><path stroke="#14161f" stroke-width="9" stroke-linecap="round" d="m270 70 20 20"/></svg>
         <h3>Property insights query engine</h3>
         <p class="soft">Python, Streamlit, pandas, FastAPI</p>
         <p>Lets realtors search and filter a cleaned real estate dataset of 1M+ rows and 25 columns.</p>
       </article>
       <article>
+        <svg viewBox="0 0 320 150" aria-hidden="true"><path fill="#8ea1f7" d="M0 0h320v150H0z"/><path fill="#14161f" d="M44 28h232v122H44z"/><path stroke="#fff" stroke-width="7" stroke-linecap="round" d="M66 56h54M84 78h88M84 100h40"/><path stroke="#ffd23f" stroke-width="7" stroke-linecap="round" d="M136 56h40M140 100h72M66 122h28"/><path fill="none" stroke="#8ea1f7" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" d="m224 62 10 10 20-22"/></svg>
         <h3>AI code optimizer</h3>
         <p class="soft">Python, CodeLlama, Ollama, Streamlit</p>
         <p>Optimises, generates, explains and debugs code with CodeLlama, running locally or in the cloud.</p>
@@ -191,7 +212,8 @@ footer li a { display: inline-block; padding-block: .5rem; }
     <article class="job">
       <p class="soft">Nov 2026 to present<br>Remote</p>
       <div>
-        <h3>AI Intern, Rudvik AI Solutions (Reborg.ai)</h3>
+        <h3>AI Intern</h3>
+        <p>Rudvik AI Solutions (Reborg.ai)</p>
         <ul>
           <li>Analyse new regulations and amendments to work out how each affects data across the company’s databases.</li>
           <li>Trace requirements to specific tables, fields and records that must be updated, restricted or flagged.</li>
@@ -202,9 +224,10 @@ footer li a { display: inline-block; padding-block: .5rem; }
     <article class="job">
       <p class="soft">Dec 2025 to Feb 2026<br>Leeds, England</p>
       <div>
-        <h3>Data Scientist Intern, Sky Bay Real Estate</h3>
+        <h3>Data Scientist Intern</h3>
+        <p>Sky Bay Real Estate</p>
         <ul>
-          <li>Built models to forecast lead conversion and client lifetime value, improving marketing resource allocation by 25%.</li>
+          <li>Built models to forecast lead conversion and client lifetime value, <strong>improving marketing resource allocation by 25%</strong>.</li>
           <li>Segmented UK investors in UAE property by profitability, using the RFME framework.</li>
           <li>Grouped properties into three clusters by rental yield, capital appreciation potential and risk, using Gaussian mixture models.</li>
           <li>Applied LSTM and XGBoost to property valuation and ROI, with interactive dashboards for non-technical stakeholders.</li>
@@ -245,7 +268,7 @@ footer li a { display: inline-block; padding-block: .5rem; }
 
 <footer id="contact" class="wrap">
   <h2>Get in touch</h2>
-  <p>Email is the best way to reach me.</p>
+  <p>The best way to reach me is by email.</p>
   <ul>
     <li><a href="mailto:musaibumar2003@gmail.com">musaibumar2003@gmail.com</a></li>
     <li><a href="https://github.com/MusaibUmar">GitHub</a></li>
